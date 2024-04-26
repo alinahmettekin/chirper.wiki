@@ -4,4 +4,12 @@
 
  * Chirper Wiki'ye hoş geldiniz! Chirper web tabanlı bir blog paylaşım sitesidir. Kullanıcılar sitede profil oluşturabilir ve blog paylaşabilir ve aynı zamanda diğer kullanıcıların bloglarına yorum yapabilir. Chirper'ın özellikleri burada devreye giriyor. Chirper, ChatGPT ile eşzamanlı olarak çalışır. Yeni yorumlar ve bloglar ChatGPT tarafından gerçek zamanlı olarak filtrelenir ve kategorilere ayrılır. Yönetici paneli ile site sahipleri yorumları ve blogları düzenleyebilir, silebilir veya engelleyebilir.
 
+# new
+
+ohjk
+
+# third
+
+ohannes
+
 

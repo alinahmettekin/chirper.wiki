@@ -1,4 +1,4 @@
-# CHIRPER
+# Chirper
 
  * [EN] Welcome to the Chirper wiki! chirper is a web-based blog sharing site. Users can create profile and share blogs on site. Users can comment on other users' blogs, this is where Chirper features comes into. Chirper works synchronously with ChatGPT. New comments and blogs are filtered and categorized by ChatGPT in real time. With Admin panel, site owners can edit, delete or block comments and blogs.
 

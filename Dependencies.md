@@ -1,4 +1,4 @@
-# VUE.JS 
+# Vue.js 
 
 We used Vue framework. Because Vue easy to develop, user friendly and has a lot of users. And Chirper is using Vue 3 Framework.
 
@@ -18,7 +18,7 @@ We use Express.js for server roof and sessions.
 
 We use chart.js library for statistic charts and operations. 
 
-# HTML, CSS, SCSS
+# Html, Css, Scss
 
 As in the other applications we used HTML and CSS beside Vue. We also used the SCSS concept in our project to some extent, although not fully.
 

@@ -1,6 +1,6 @@
 # ChatGPT 
 
-ChatGPT queries is not free. And have a lot of url. We used gpt4 for better answers in Chirper. Because gpt-3.5 or gpt3.5-turbo can't give us right answers sometime. But these can be used. Beside better answers, gpt4-turbo queries more expensive than others. 
+ChatGPT queries is not free. And have a lot of url. We used gpt4 for better answers in Chirper. Because gpt-3.5 or gpt3.5-turbo can't give us right answers sometime. But these can be used. Beside better answers, gpt4 queries more expensive than others. 
 
 First, we define the constant sentence. We define this so that ChatGPT can categorize the comment according to what. And function is taking the users' comment content on typing for queries. Then constant sentence and comment content are combined and sent to ChatGPT. 
 

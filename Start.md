@@ -28,7 +28,7 @@ Users can click to blogs to view all blog post or comments made.
 
 ![image](https://github.com/alinahmettekin/chirper/assets/74686688/64c8f663-f902-446d-a20d-311c39e0098e)
 
-![image](https://github.com/alinahmettekin/chirper/assets/74686688/75bdaca2-af3e-49d7-8972-ae15cb8c4af6)
+![image](https://github.com/alinahmettekin/chirper/assets/74686688/2495b7bf-56e4-4fa8-8163-509cc5de5b90)
 
 ### Make Comment On Blog Page
 

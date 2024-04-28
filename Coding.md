@@ -63,20 +63,11 @@ async sendComment(e) {
         .replace(/[\s\n.;]/g, ""); //deleting spaces and punctuation. 
 
       switch (commentType) {
-        case "Bad Speech":
-          commentDisplay = false;
-          break;
-        case "Racist":
-          commentDisplay = false;
-          break;
-        case "Abusive":
-          commentDisplay = false;
-          break;
-        case "Derogatory":
-          commentDisplay = false;
+        case "Normal":
+          commentDisplay = true;
           break;
         default:
-          commentDisplay = true;
+          commentDisplay = false;
           break;
       } // we determine final situation. 
 ```

@@ -45,7 +45,7 @@ Users have own profile page. We can see users profile page to look users' blogs 
 
 ## Dashboard (Admin Panel)
 
-After all, ChatGPT is an AI Can make mistakes sometime, both to prevent this and to have control over the site, we have an admin panel. The user or admin who access this panel (can authorized by database) can control web sites users, comments and blogs. Admin be able to edit category name which categorized by ChatGPT, comments display, blogs display, users display or similar things. 
+After all, ChatGPT is an AI. And can make mistakes sometime, both to prevent this and to have control over the site, we have an admin panel. The user or admin who access this panel (can authorized by database) can control web sites users, comments and blogs. Admin be able to edit category name which categorized by ChatGPT, comments display, blogs display, users display or similar things. 
 
 The dashboard panel have soft statistics charts and notification area. Charts shows the count of banned or unbanned users, blogs and comments. If ChatGPT couldn't categorized the comments, these notifications will be warning us. And the other pages show detailed comments, blogs and users' info's. We can select specific comment type on comment page.
 

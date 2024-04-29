@@ -12,11 +12,11 @@ Our url query from database using Axios library.
 
 ## Express 
 
-We use Express.js for server roof and sessions.
+We used Express.js for server roof and sessions.
 
 ## Chart.js 
 
-We use chart.js library for statistic charts and operations. 
+We used chart.js library for statistic charts and operations. 
 
 # Html, Css, Scss
 
